@@ -96,6 +96,4 @@ The system provides movie recommendations based on similarities between movie fe
 
 
 
-**Vaishnavi Nitin Dhange**
 
-GitHub: Add your GitHub profile link here.
